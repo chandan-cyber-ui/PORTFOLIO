@@ -1,0 +1,98 @@
+#about{
+  height: 100%;
+  width: 100%;
+  
+  display: flex;
+
+  scroll-margin-top: 120px; /* ✅ space before fixed nav when scrolling */
+  padding-top: 120px; /* ✅ prevents content overlap */
+}
+.leftabout {
+  width: 50%;
+  height: 100%;
+  /* background-color: green;; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.rightabout {
+  width: 50%;
+  height: 100%;
+  /* background-color: rgb(33, 16, 98);; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+  
+}
+.circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  background-color: rgb(66, 180, 205);
+  box-shadow: 2px 2px 20px  rgb(66, 180, 205);
+  
+ 
+}
+.line {
+  width: 2px;
+  height: 100px;
+  background-color:rgb(66, 180, 205);
+  margin:2px 2px ;
+}
+.circles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+.aboutdetails ul li{
+    list-style: none;
+}
+.aboutdetails h1{
+    font-size: 30px;
+     background: linear-gradient(to right,rgb(198,42,96),white);
+    background-clip:text;
+    color: transparent;
+    margin: 20px;
+}
+.aboutdetails li{
+  color: white;
+  
+}
+.aboutdetails span{
+    color: #7ad7ea;
+  
+}
+.personalinfo{
+    width: 100%;
+  
+}
+
+.education{
+    width: 100%;
+}
+.skills{
+    width: 100%;
+}
+
+
+@media (max-width: 750px)  {
+  #about {
+    flex-direction: column;
+    
+  }
+
+  .leftabout {
+    width: 100%;
+    height: 50vh;
+  }
+  .rightabout{
+    width: 100%;
+    height: 50vh;
+    margin-top: 60px;
+  }
+}

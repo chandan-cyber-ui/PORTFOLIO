@@ -1,0 +1,46 @@
+.card{
+    width: 300px;
+    height: 150px;
+    background-color: rgb(20, 26, 31);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid red; */
+    margin: 10px;
+    box-shadow: 2px 2px 20px lightblue;
+    border-radius: 10px;
+     object-fit: cover;  
+    
+
+}
+.card h2{
+  text-align: center;
+  background: linear-gradient(to right,rgb(198,42,96),white);
+    background-clip:text;
+    color: transparent;
+ 
+}
+.hovercard {
+   width: 100%;
+    height: 100%;
+    /* background-color: aliceblue; */
+    background:linear-gradient(to top,rgb(88,204,227),black);
+    position: absolute;
+    bottom: 0;
+    transform: translateY(100%);
+    transition: all 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.hovercard img {
+  width: 60%;
+   object-fit: cover;  
+}
+.card:hover .hovercard{
+  transform: translateY(0%);
+  
+}

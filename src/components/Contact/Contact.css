@@ -1,0 +1,104 @@
+#contact{
+    width: 100%;
+    height: 500px;
+    /* border: 2px solid white; */
+    display: flex;
+    scroll-margin-top: 120px; /* ✅ space before fixed nav when scrolling */
+  padding-top: 120px; /* ✅ prevents content overlap */
+}
+#contact h1 {
+  text-align: center;
+   background: linear-gradient(to right,rgb(66,180,205),white);
+    background-clip:text;
+    color: transparent;
+    display: flex;
+   
+}
+.leftcontact {
+  height: 100%0;
+  width: 50%;
+  /* border: 2px solid white; */
+  display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.leftcontact img{
+    height: 300px;
+    width: 300px;
+    filter:drop-shadow(2px 2px 10px rgb(87, 159, 173));
+    
+}
+.rightcontact {
+  width: 50%;
+  height: 100%;
+  /* border: 2px solid red; */
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+}
+form{
+    height: 80%;
+    width: 40%;
+    background-color:rgb(22, 25, 29) ;
+
+    box-shadow: 2px 2px 10px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ border-radius: 10px;
+}
+form input{
+    height: 40px;
+    width: 250px;
+    margin: 20px;
+    border-radius: 10px;
+    padding-left: 15px;
+
+}
+textarea{
+    height: 100px;
+    width: 250px;
+    margin: 20px;
+    border-radius: 10px;
+
+}
+#btn{
+   /* background: linear-gradient(to right,rgb(198,42,96),white);
+    background-clip:text;
+    color: transparent; */
+    background-color: #8fe0dd;
+    font-size: large;
+    font-weight: bold;
+}
+#btn:hover {
+  background-color: #007b83; /* color when hovered */
+}
+@media (max-width:750px) {
+  #contact {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .leftcontact,
+  .rightcontact {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .leftcontact img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  #btn {
+    width: 100%;
+  }
+}

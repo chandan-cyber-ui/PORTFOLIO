@@ -1,0 +1,61 @@
+#project{
+    width: 100%;
+    height: 700px;
+    /* border: 2px solid white; */
+    scroll-margin-top: 120px; /* ✅ space before fixed nav when scrolling */
+  padding-top: 120px; /* ✅ prevents content overlap */
+   
+
+
+}
+#project h1{
+    text-align: center;
+    background: linear-gradient(to right,rgb(66,180,205),white);
+    background-clip:text;
+    color: transparent;
+}
+.slider {
+    width: 100%;
+    height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* overflow-x: scroll;
+  overflow-y: hidden; */
+}
+@media (max-width:750px) {
+  #project {
+    height: auto;
+    padding: 10px;
+  }
+
+  #project h1 {
+    font-size: 1.5rem;
+  }
+
+  .slider {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .slider .card {
+    width: 90%;
+    height: 180px;
+  }
+}
+
+/* 💻 Tablets (600px – 1024px) */
+@media (min-width: 601px){
+  #project h1 {
+    font-size: 1.8rem;
+  }
+
+  .slider {
+    gap: 15px;
+  }
+
+  .slider .card {
+    min-width: 250px;
+    height: 180px;
+  }
+}
